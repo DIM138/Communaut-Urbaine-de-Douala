@@ -1,0 +1,52 @@
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUD - Signalement & Passage HYSACAM</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header>
+    <div class="menu-overlay">
+      <img src="images/logo_cud4.png" alt="logo_cud4" class="logo_cud4">
+      <div>
+        <h1>🌍 CUD - HYSACAM</h1>
+        <p>Plateforme citoyenne de signalement et d’information</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== FORMULAIRE ===== -->
+  <section id="report-section">
+    <h2>♻️ Signaler un point de déchets</h2>
+    <form id="reportForm">
+      <input type="text" id="quartier" placeholder="Nom du quartier" required>
+      <textarea id="description" placeholder="Décrivez le problème..." required></textarea>
+      <button type="submit"> 📲 Signaler via WhatsApp ma position 📍</button>
+    </form>
+  </section>
+
+  <!-- ===== CARTE ===== -->
+  <section id="map-section">
+    <h2>🗺️ Carte des signalements et du passage HYSACAM avec les horaires</h2>
+    <button id="enableNotifBtn">🔔 Activer les notifications</button>
+    <div id="legend">
+      <label><input type="checkbox" id="toggleSignalements" checked> 🔴 Signalements</label>
+      <label><input type="checkbox" id="toggleDepots" checked> 🟢 Dépôts</label>
+      <label><input type="checkbox" id="toggleTrajets" checked> 🚛 Trajets HYSACAM</label>
+    </div>
+
+    <div id="map"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Communauté Urbaine de Douala | HYSACAM</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

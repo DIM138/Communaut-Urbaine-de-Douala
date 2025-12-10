@@ -1,0 +1,109 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f5f7fa;
+  color: #222;
+}
+
+/* === HEADER === */
+header {
+  background: linear-gradient(135deg, #004f70, #00aaff);
+  color: white;
+  padding: 1em 2em;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.menu-overlay {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+/* === FORMULAIRE === */
+#report-section {
+  background: white;
+  width: 90%;
+  max-width: 800px;
+  margin: 1.5em auto;
+  border-radius: 12px;
+  padding: 1.5em;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+#reportForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+}
+
+#reportForm input,
+#reportForm textarea {
+  padding: 0.8em;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#reportForm button {
+  background: linear-gradient(135deg, #25d366, #128C7E);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 1em;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#reportForm button:hover {
+  transform: scale(1.05);
+}
+
+/* === CARTE === */
+#map-section {
+  background: white;
+  width: 90%;
+  max-width: 1000px;
+  margin: 1.5em auto;
+  border-radius: 12px;
+  padding: 1.5em;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+#map {
+  height: 550px;
+  border-radius: 10px;
+  margin-top: 1em;
+}
+
+/* === LÉGENDE === */
+#legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  font-weight: bold;
+  margin-bottom: 0.8em;
+}
+
+#legend label {
+  cursor: pointer;
+  user-select: none;
+}
+
+footer {
+  text-align: center;
+  background: #004f70;
+  color: white;
+  padding: 1em;
+  margin-top: 2em;
+}
